@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dermatology Website Design System - Calm, Professional, Authoritative */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Text:wght@400;600&display=swap');
+
+@layer base {
+  :root {
+    /* Brand Colors - Soft, Muted Professional Palette */
+    --background: 35 20% 97%;               /* Warm cream white */
+    --foreground: 210 15% 20%;              /* Deep charcoal */
+
+    --card: 0 0% 100%;                      /* Pure white cards */
+    --card-foreground: 210 15% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 15% 20%;
+
+    /* Primary - Sage Green with Pink Undertones */
+    --primary: 140 15% 45%;                 /* Sage with subtle warmth */
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - Warm Blush Beige */
+    --secondary: 15 25% 88%;                /* Light blush beige */
+    --secondary-foreground: 210 15% 20%;
+
+    /* Muted - Soft Pink-Beige */
+    --muted: 20 15% 92%;                    /* Very light pink-beige */
+    --muted-foreground: 210 10% 50%;
+
+    /* Accent - Soft Dusty Rose */
+    --accent: 340 20% 85%;                  /* Soft dusty rose */
+    --accent-foreground: 210 15% 20%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 20 15% 85%;                   /* Warm pink-beige border */
+    --input: 20 15% 85%;
+    --ring: 140 15% 45%;
+
+    /* Custom Dermatology Brand Elements */
+    --radius: 0.75rem;                      /* Slightly rounded for warmth */
+    
+    /* Gradients - Subtle Pink Undertones */
+    --gradient-hero: linear-gradient(135deg, hsl(140 15% 45%), hsl(340 20% 65%));
+    --gradient-section: linear-gradient(180deg, hsl(35 20% 97%), hsl(20 15% 94%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(20 10% 98%));
+
+    /* Shadows - Soft, Professional */
+    --shadow-card: 0 4px 20px -4px hsl(140 20% 45% / 0.1);
+    --shadow-testimonial: 0 8px 25px -5px hsl(140 15% 35% / 0.15);
+    --shadow-cta: 0 6px 24px -6px hsl(140 25% 40% / 0.25);
+
+    /* Typography Spacing */
+    --leading-relaxed: 1.75;
+    --tracking-wide: 0.025em;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 210 15% 8%;                  /* Dark charcoal */
+    --foreground: 35 20% 95%;                  /* Light cream */
+
+    --card: 210 15% 10%;
+    --card-foreground: 35 20% 95%;
+
+    --popover: 210 15% 10%;
+    --popover-foreground: 35 20% 95%;
+
+    --primary: 140 25% 55%;                    /* Brighter sage for dark mode */
+    --primary-foreground: 210 15% 8%;
+
+    --secondary: 210 10% 15%;                  /* Dark neutral */
+    --secondary-foreground: 35 20% 95%;
+
+    --muted: 210 10% 12%;
+    --muted-foreground: 210 10% 65%;
+
+    --accent: 200 15% 20%;
+    --accent-foreground: 35 20% 95%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 35 20% 95%;
+
+    --border: 210 10% 18%;
+    --input: 210 10% 18%;
+    --ring: 140 25% 55%;
+
+    /* Update gradients for dark mode */
+    --gradient-hero: linear-gradient(135deg, hsl(140 25% 45%), hsl(140 20% 55%));
+    --gradient-section: linear-gradient(180deg, hsl(210 15% 8%), hsl(210 12% 10%));
+    --gradient-card: linear-gradient(145deg, hsl(210 15% 10%), hsl(210 12% 12%));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter;
+    line-height: var(--leading-relaxed);
+    letter-spacing: var(--tracking-wide);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-crimson;
+  }
+
+  .text-hero {
+    @apply text-5xl md:text-6xl font-crimson font-semibold tracking-tight;
+  }
+
+  .text-section-heading {
+    @apply text-3xl md:text-4xl font-crimson font-semibold mb-6;
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-section {
+    background: var(--gradient-section);
+  }
+
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-testimonial {
+    box-shadow: var(--shadow-testimonial);
+  }
+
+  .shadow-cta {
+    box-shadow: var(--shadow-cta);
+  }
+}
